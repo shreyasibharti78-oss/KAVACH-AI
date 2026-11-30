@@ -380,8 +380,8 @@ export default function DashboardLayout() {
         </nav>
       </div>
 
-      {/* Floating KAVACH AI Assistant */}
-      <div className="hidden sm:block">
+      {/* Floating KAVACH AI Assistant (positioned above mobile/tablet bottom nav when < lg) */}
+      <div className="hidden lg:block">
         <KavachAssistant />
       </div>
     </div>
