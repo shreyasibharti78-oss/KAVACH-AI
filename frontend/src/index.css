@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kavach-bg: #080D19;
+  --color-kavach-secondary: #101827;
+  --color-kavach-card: #141F32;
+  --color-kavach-accent: #00E5A8;
+  --color-kavach-blue: #00B8FF;
+  --color-kavach-warning: #FFB020;
+  --color-kavach-danger: #FF4757;
+  --color-kavach-text: #F8FAFC;
+  --color-kavach-muted: #94A3B8;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #080D19;
+    color: #F8FAFC;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #080D19;
+  }
+}
+
+/* Glassmorphism & Cybersecurity Surfaces */
+.glass-card {
+  background: linear-gradient(145deg, rgba(20, 31, 50, 0.88), rgba(16, 24, 39, 0.92));
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+.glass-card-glow {
+  background: linear-gradient(145deg, rgba(20, 31, 50, 0.92), rgba(16, 24, 39, 0.95));
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(0, 229, 168, 0.22);
+  box-shadow: 0 0 28px rgba(0, 229, 168, 0.08), 0 10px 34px rgba(0, 0, 0, 0.45);
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(0, 229, 168, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 184, 255, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.glow-accent {
+  box-shadow: 0 0 24px rgba(0, 229, 168, 0.35);
+}
+
+.glow-danger {
+  box-shadow: 0 0 32px rgba(255, 71, 87, 0.45);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #080D19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2d47;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00E5A8;
+}
